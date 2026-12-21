@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="66" viewBox="0 0 880 66" fill="none">
+  <defs>
+    <linearGradient id="fBg" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#FFF5F9"/>
+      <stop offset="50%" stop-color="#F5F3FF"/>
+      <stop offset="100%" stop-color="#EFF6FF"/>
+    </linearGradient>
+  </defs>
+  <style>
+    .rnd { font-family: 'Nunito', 'Quicksand', 'Comic Sans MS', 'Segoe UI Rounded', 'SF Pro Rounded', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; }
+    @keyframes beat {
+      0%, 100% { transform: scale(1); }
+      50% { transform: scale(1.22); }
+    }
+    .hb { transform-box: fill-box; transform-origin: center; animation: beat 1.5s ease-in-out infinite; }
+    @media (prefers-reduced-motion: reduce) { .hb { animation: none; } }
+  </style>
+  <rect x="2" y="2" width="876" height="62" rx="18" fill="url(#fBg)" stroke="#F9A8D4" stroke-width="2"/>
+  <path class="hb" d="M294 29 C294 24 286 24 286 30 C286 36 294 41 294 41 C294 41 302 36 302 30 C302 24 294 24 294 29 Z" fill="#EC4899"/>
+  <text x="446" y="38" text-anchor="middle" class="rnd" font-size="14" font-weight="800" fill="#6B21A8">Made with love by HHPhong · Thanks for visiting my GitHub! 🌸</text>
+  <path class="hb" d="M680 29 C680 24 672 24 672 30 C672 36 680 41 680 41 C680 41 688 36 688 30 C688 24 680 24 680 29 Z" fill="#A855F7"/>
+</svg>

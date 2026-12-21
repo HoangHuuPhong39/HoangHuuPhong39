@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="286" height="196" viewBox="0 0 286 196" fill="none">
+  <defs>
+    <linearGradient id="cBg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FAF5FF"/>
+      <stop offset="100%" stop-color="#EDE9FE"/>
+    </linearGradient>
+    <clipPath id="cc">
+      <rect x="2" y="2" width="282" height="192" rx="20"/>
+    </clipPath>
+  </defs>
+  <style>
+    .rnd { font-family: 'Nunito', 'Quicksand', 'Comic Sans MS', 'Segoe UI Rounded', 'SF Pro Rounded', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; }
+    @keyframes bob {
+      0%, 100% { transform: translateY(0px); }
+      50% { transform: translateY(-5px); }
+    }
+    @keyframes twk {
+      0%, 100% { opacity: 1; transform: scale(1); }
+      50% { opacity: 0.35; transform: scale(0.6); }
+    }
+    .mascot { animation: bob 3.2s ease-in-out infinite; }
+    .spk { transform-box: fill-box; transform-origin: center; animation: twk 2.5s ease-in-out infinite; }
+    @media (prefers-reduced-motion: reduce) {
+      .mascot, .spk { animation: none; }
+    }
+  </style>
+
+  <g clip-path="url(#cc)">
+    <rect width="286" height="196" fill="url(#cBg)"/>
+    <!-- Soft Pastel Cloud Bubble behind Mascot -->
+    <circle cx="238" cy="48" r="56" fill="#FFFFFF" fill-opacity="0.65"/>
+
+    <!-- Twinkling Star -->
+    <path class="spk" d="M180 28 Q180 35 187 35 Q180 35 180 42 Q180 35 173 35 Q180 35 180 28 Z" fill="#7C3AED"/>
+
+    <!-- Top Badge -->
+    <rect x="18" y="18" width="132" height="24" rx="12" fill="#FFFFFF" stroke="#C4B5FD" stroke-width="1.3"/>
+    <text x="84" y="34" text-anchor="middle" class="rnd" font-size="10.5" font-weight="800" fill="#7C3AED">⭐ 2 STARS · TS</text>
+
+    <!-- Animated Kawaii Mascot Top-Right -->
+    <g class="mascot" transform="translate(204, 18)">
+      
+  <path d="M18 28 V18 C18 9 46 9 46 18 V28" stroke="#7C3AED" stroke-width="5" stroke-linecap="round" fill="none"/>
+  <rect x="10" y="26" width="44" height="36" rx="12" fill="#EDE9FE" stroke="#7C3AED" stroke-width="3.2"/>
+  <circle cx="24" cy="42" r="3.2" fill="#4C1D95"/><circle cx="40" cy="42" r="3.2" fill="#4C1D95"/>
+  <circle cx="23" cy="40.8" r="1.2" fill="#FFFFFF"/><circle cx="39" cy="40.8" r="1.2" fill="#FFFFFF"/>
+  <ellipse cx="19" cy="47" rx="3.5" ry="2.2" fill="#F9A8D4"/><ellipse cx="45" cy="47" rx="3.5" ry="2.2" fill="#F9A8D4"/>
+  <path d="M29 48 Q32 52 35 48" stroke="#7C3AED" stroke-width="2.4" stroke-linecap="round" fill="none"/>
+
+    </g>
+
+    <!-- Title & Subtitle -->
+    <text x="18" y="82" class="rnd" font-size="24" font-weight="900" fill="#4C1D95">ATCSDL</text>
+    <text x="18" y="102" class="rnd" font-size="12" font-weight="800" fill="#7C3AED">Database Security</text>
+
+    <!-- Description -->
+    <text x="18" y="126" class="rnd" font-size="12" font-weight="600" fill="#581C87">Hệ thống bảo vệ &amp; phân quyền</text>
+    <text x="18" y="144" class="rnd" font-size="12" font-weight="600" fill="#581C87">an toàn cơ sở dữ liệu 🔒</text>
+
+    <!-- Bottom Tags -->
+    <rect x="18" y="158" width="90" height="23" rx="11.5" fill="#FFFFFF" stroke="#C4B5FD" stroke-width="1.2"/>
+    <text x="63" y="173.5" text-anchor="middle" class="rnd" font-size="10.5" font-weight="800" fill="#581C87">DB Security</text>
+
+    <rect x="114" y="158" width="96" height="23" rx="11.5" fill="#FFFFFF" stroke="#C4B5FD" stroke-width="1.2"/>
+    <text x="162" y="173.5" text-anchor="middle" class="rnd" font-size="10.5" font-weight="800" fill="#581C87">TypeScript</text>
+
+    <text x="266" y="175" text-anchor="end" class="rnd" font-size="15" font-weight="900" fill="#7C3AED">➜</text>
+  </g>
+
+  <rect x="2" y="2" width="282" height="192" rx="20" fill="none" stroke="#C4B5FD" stroke-width="2.2"/>
+</svg>
