@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="58" viewBox="0 0 880 58" shape-rendering="crispEdges" fill="none">
+  <style>
+    .px { font-family: 'Press Start 2P', 'Silkscreen', 'Courier New', 'JetBrains Mono', Consolas, monospace; }
+    @keyframes hb { 0%,100% { transform: translateY(0px); } 50% { transform: translateY(-3px); } }
+    .hb { animation: hb 1.2s steps(2) infinite; }
+    @media (prefers-reduced-motion: reduce) { .hb { animation: none; } }
+  </style>
+  
+    <rect x="8" y="4" width="864" height="50" fill="#FFF5F9"/>
+    <rect x="4" y="8" width="872" height="42" fill="#FFF5F9"/>
+    <!-- Outer pixel border -->
+    <rect x="8" y="0" width="864" height="4" fill="#A855F7"/>
+    <rect x="8" y="54" width="864" height="4" fill="#A855F7"/>
+    <rect x="0" y="8" width="4" height="42" fill="#A855F7"/>
+    <rect x="876" y="8" width="4" height="42" fill="#A855F7"/>
+    <rect x="4" y="4" width="4" height="4" fill="#A855F7"/>
+    <rect x="872" y="4" width="4" height="4" fill="#A855F7"/>
+    <rect x="4" y="50" width="4" height="4" fill="#A855F7"/>
+    <rect x="872" y="50" width="4" height="4" fill="#A855F7"/>
+    <!-- Inner crisp highlight border -->
+    <rect x="8" y="4" width="864" height="4" fill="#FFFFFF"/>
+    <rect x="4" y="8" width="4" height="42" fill="#FFFFFF"/>
+    
+  <g class="hb"><rect x="150" y="21" width="4" height="2" fill="#9D174D"/>
+<rect x="160" y="21" width="4" height="2" fill="#9D174D"/>
+<rect x="148" y="23" width="2" height="2" fill="#9D174D"/>
+<rect x="150" y="23" width="4" height="2" fill="#F472B6"/>
+<rect x="154" y="23" width="2" height="2" fill="#9D174D"/>
+<rect x="158" y="23" width="2" height="2" fill="#9D174D"/>
+<rect x="160" y="23" width="4" height="2" fill="#F472B6"/>
+<rect x="164" y="23" width="2" height="2" fill="#9D174D"/>
+<rect x="148" y="25" width="2" height="2" fill="#9D174D"/>
+<rect x="150" y="25" width="2" height="2" fill="#F472B6"/>
+<rect x="152" y="25" width="2" height="2" fill="#FFFFFF"/>
+<rect x="154" y="25" width="2" height="2" fill="#F472B6"/>
+<rect x="156" y="25" width="2" height="2" fill="#9D174D"/>
+<rect x="158" y="25" width="6" height="2" fill="#F472B6"/>
+<rect x="164" y="25" width="2" height="2" fill="#9D174D"/>
+<rect x="148" y="27" width="2" height="2" fill="#9D174D"/>
+<rect x="150" y="27" width="14" height="2" fill="#F472B6"/>
+<rect x="164" y="27" width="2" height="2" fill="#9D174D"/>
+<rect x="150" y="29" width="2" height="2" fill="#9D174D"/>
+<rect x="152" y="29" width="10" height="2" fill="#F472B6"/>
+<rect x="162" y="29" width="2" height="2" fill="#9D174D"/>
+<rect x="152" y="31" width="2" height="2" fill="#9D174D"/>
+<rect x="154" y="31" width="6" height="2" fill="#F472B6"/>
+<rect x="160" y="31" width="2" height="2" fill="#9D174D"/>
+<rect x="154" y="33" width="2" height="2" fill="#9D174D"/>
+<rect x="156" y="33" width="2" height="2" fill="#F472B6"/>
+<rect x="158" y="33" width="2" height="2" fill="#9D174D"/>
+<rect x="156" y="35" width="2" height="2" fill="#9D174D"/></g>
+  <text x="440" y="34" text-anchor="middle" class="px" font-size="11.5" font-weight="700" fill="#6B21A8">THANKS FOR VISITING HHPHONG'S PIXEL WORLD ★ GG!</text>
+  <g class="hb"><rect x="716" y="21" width="4" height="2" fill="#9D174D"/>
+<rect x="726" y="21" width="4" height="2" fill="#9D174D"/>
+<rect x="714" y="23" width="2" height="2" fill="#9D174D"/>
+<rect x="716" y="23" width="4" height="2" fill="#F472B6"/>
+<rect x="720" y="23" width="2" height="2" fill="#9D174D"/>
+<rect x="724" y="23" width="2" height="2" fill="#9D174D"/>
+<rect x="726" y="23" width="4" height="2" fill="#F472B6"/>
+<rect x="730" y="23" width="2" height="2" fill="#9D174D"/>
+<rect x="714" y="25" width="2" height="2" fill="#9D174D"/>
+<rect x="716" y="25" width="2" height="2" fill="#F472B6"/>
+<rect x="718" y="25" width="2" height="2" fill="#FFFFFF"/>
+<rect x="720" y="25" width="2" height="2" fill="#F472B6"/>
+<rect x="722" y="25" width="2" height="2" fill="#9D174D"/>
+<rect x="724" y="25" width="6" height="2" fill="#F472B6"/>
+<rect x="730" y="25" width="2" height="2" fill="#9D174D"/>
+<rect x="714" y="27" width="2" height="2" fill="#9D174D"/>
+<rect x="716" y="27" width="14" height="2" fill="#F472B6"/>
+<rect x="730" y="27" width="2" height="2" fill="#9D174D"/>
+<rect x="716" y="29" width="2" height="2" fill="#9D174D"/>
+<rect x="718" y="29" width="10" height="2" fill="#F472B6"/>
+<rect x="728" y="29" width="2" height="2" fill="#9D174D"/>
+<rect x="718" y="31" width="2" height="2" fill="#9D174D"/>
+<rect x="720" y="31" width="6" height="2" fill="#F472B6"/>
+<rect x="726" y="31" width="2" height="2" fill="#9D174D"/>
+<rect x="720" y="33" width="2" height="2" fill="#9D174D"/>
+<rect x="722" y="33" width="2" height="2" fill="#F472B6"/>
+<rect x="724" y="33" width="2" height="2" fill="#9D174D"/>
+<rect x="722" y="35" width="2" height="2" fill="#9D174D"/></g>
+</svg>
