@@ -38,8 +38,9 @@
     <text x="84" y="34" text-anchor="middle" class="rnd" font-size="10.5" font-weight="800" fill="#7C3AED">⭐ 2 STARS · TS</text>
 
     <!-- Animated Kawaii Mascot Top-Right -->
-    <g class="mascot" transform="translate(204, 18)">
-      
+    <g transform="translate(204, 16)">
+      <g class="mascot">
+        
   <path d="M18 28 V18 C18 9 46 9 46 18 V28" stroke="#7C3AED" stroke-width="5" stroke-linecap="round" fill="none"/>
   <rect x="10" y="26" width="44" height="36" rx="12" fill="#EDE9FE" stroke="#7C3AED" stroke-width="3.2"/>
   <circle cx="24" cy="42" r="3.2" fill="#4C1D95"/><circle cx="40" cy="42" r="3.2" fill="#4C1D95"/>
@@ -47,6 +48,7 @@
   <ellipse cx="19" cy="47" rx="3.5" ry="2.2" fill="#F9A8D4"/><ellipse cx="45" cy="47" rx="3.5" ry="2.2" fill="#F9A8D4"/>
   <path d="M29 48 Q32 52 35 48" stroke="#7C3AED" stroke-width="2.4" stroke-linecap="round" fill="none"/>
 
+      </g>
     </g>
 
     <!-- Title & Subtitle -->

@@ -38,8 +38,9 @@
     <text x="84" y="34" text-anchor="middle" class="rnd" font-size="10.5" font-weight="800" fill="#DB2777">✨ FEATURED · PYTHON</text>
 
     <!-- Animated Kawaii Mascot Top-Right -->
-    <g class="mascot" transform="translate(204, 18)">
-      
+    <g transform="translate(204, 16)">
+      <g class="mascot">
+        
   <path d="M32 4 L6 15 V33 C6 49 17 61 32 66 C47 61 58 49 58 33 V15 L32 4 Z" fill="#FCE7F3" stroke="#DB2777" stroke-width="3.2" stroke-linejoin="round"/>
   <path d="M32 10 L12 18.5 V33 C12 45 20.5 54.5 32 59 C43.5 54.5 52 45 52 33 V18.5 L32 10 Z" fill="#FFFFFF" fill-opacity="0.75"/>
   <circle cx="24" cy="34" r="3.2" fill="#581C87"/><circle cx="40" cy="34" r="3.2" fill="#581C87"/>
@@ -47,6 +48,7 @@
   <ellipse cx="19" cy="39" rx="3.5" ry="2.2" fill="#FDA4AF"/><ellipse cx="45" cy="39" rx="3.5" ry="2.2" fill="#FDA4AF"/>
   <path d="M28 40 Q32 45 36 40" stroke="#DB2777" stroke-width="2.4" stroke-linecap="round" fill="none"/>
 
+      </g>
     </g>
 
     <!-- Title & Subtitle -->

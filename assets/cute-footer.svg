@@ -16,7 +16,7 @@
     @media (prefers-reduced-motion: reduce) { .hb { animation: none; } }
   </style>
   <rect x="2" y="2" width="876" height="62" rx="18" fill="url(#fBg)" stroke="#F9A8D4" stroke-width="2"/>
-  <path class="hb" d="M294 29 C294 24 286 24 286 30 C286 36 294 41 294 41 C294 41 302 36 302 30 C302 24 294 24 294 29 Z" fill="#EC4899"/>
-  <text x="446" y="38" text-anchor="middle" class="rnd" font-size="14" font-weight="800" fill="#6B21A8">Made with love by HHPhong · Thanks for visiting my GitHub! 🌸</text>
-  <path class="hb" d="M680 29 C680 24 672 24 672 30 C672 36 680 41 680 41 C680 41 688 36 688 30 C688 24 680 24 680 29 Z" fill="#A855F7"/>
+  <path class="hb" d="M168 29 C168 24 160 24 160 30 C160 36 168 41 168 41 C168 41 176 36 176 30 C176 24 168 24 168 29 Z" fill="#EC4899"/>
+  <text x="440" y="38" text-anchor="middle" class="rnd" font-size="14" font-weight="800" fill="#6B21A8">Made with love by HHPhong · Thanks for visiting my GitHub! 🌸</text>
+  <path class="hb" d="M712 29 C712 24 704 24 704 30 C704 36 712 41 712 41 C712 41 720 36 720 30 C720 24 712 24 712 29 Z" fill="#A855F7"/>
 </svg>

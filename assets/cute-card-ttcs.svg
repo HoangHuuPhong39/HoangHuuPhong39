@@ -38,8 +38,9 @@
     <text x="84" y="34" text-anchor="middle" class="rnd" font-size="10.5" font-weight="800" fill="#0284C7">🧋 CORE LAB · PYTHON</text>
 
     <!-- Animated Kawaii Mascot Top-Right -->
-    <g class="mascot" transform="translate(204, 18)">
-      
+    <g transform="translate(204, 16)">
+      <g class="mascot">
+        
   <rect x="28" y="4" width="8" height="22" rx="3" fill="#F472B6" stroke="#0284C7" stroke-width="2.4"/>
   <path d="M14 22 H50 L45 60 C44.5 63 42 64 39 64 H25 C22 64 19.5 63 19 60 L14 22 Z" fill="#E0F2FE" stroke="#0284C7" stroke-width="3.2" stroke-linejoin="round"/>
   <ellipse cx="32" cy="22" rx="18" ry="5" fill="#BAE6FD" stroke="#0284C7" stroke-width="2.5"/>
@@ -48,6 +49,7 @@
   <ellipse cx="20" cy="43" rx="3" ry="2" fill="#FDA4AF"/><ellipse cx="44" cy="43" rx="3" ry="2" fill="#FDA4AF"/>
   <path d="M29 43 Q32 47 35 43" stroke="#0284C7" stroke-width="2.2" stroke-linecap="round" fill="none"/>
 
+      </g>
     </g>
 
     <!-- Title & Subtitle -->
